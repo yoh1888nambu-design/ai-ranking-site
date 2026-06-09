@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【保存版】大学生向けAIツールランキング 2026</title>
+  <meta name="description" content="大学生必見！ChatGPT・Claude・Perplexity・NotebookLMを徹底比較。レポート・就活に使えるAIランキングTOP4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- トレンドマーキー -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee">
+      <span>🔥 保存版</span>
+      <span>📚 大学生必見</span>
+      <span>💡 AI活用</span>
+      <span>✨ 2026最新</span>
+      <span>🎓 レポート効率化</span>
+      <span>🚀 就活にも使える</span>
+      <span>🔥 保存版</span>
+      <span>📚 大学生必見</span>
+      <span>💡 AI活用</span>
+      <span>✨ 2026最新</span>
+      <span>🎓 レポート効率化</span>
+      <span>🚀 就活にも使える</span>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a href="#" class="nav-logo">AI<span>RANK</span></a>
+      <div class="nav-links">
+        <a href="#intro">はじめに</a>
+        <a href="#ranking">ランキング</a>
+        <a href="#favorites">お気に入り<span class="fav-count" id="nav-fav-count">0</span></a>
+        <a href="#share">シェア</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="header">
+    <div class="container header-inner">
+      <div class="viral-stamp">保存版</div>
+
+      <div class="header-badge anim-pop">
+        <span class="pulse-dot"></span>
+        TRENDING 2026
+      </div>
+
+      <p class="header-label anim-fade-up" style="--delay: 0.1s">For University Students</p>
+
+      <h1 class="header-title">
+        <span class="title-line anim-fade-up" style="--delay: 0.2s">大学生向け</span>
+        <span class="title-line title-line--accent anim-fade-up" style="--delay: 0.35s">AIツールランキング</span>
+      </h1>
+
+      <p class="header-hook anim-fade-up" style="--delay: 0.5s">
+        「どのAI使えばいいの？」に<span class="highlight">完全回答</span>
+      </p>
+
+      <p class="header-desc anim-fade-up" style="--delay: 0.6s">
+        レポート・勉強・就活に使えるAIを、初心者にもわかりやすく紹介します。
+      </p>
+
+      <div class="engagement-bar anim-fade-up" style="--delay: 0.7s">
+        <div class="engagement-item">
+          <span class="engagement-icon">👀</span>
+          <span class="engagement-value" data-count="12847">0</span>
+          <span class="engagement-label">views</span>
+        </div>
+        <div class="engagement-item">
+          <span class="engagement-icon">🔖</span>
+          <span class="engagement-value" data-count="3421">0</span>
+          <span class="engagement-label">saves</span>
+        </div>
+        <div class="engagement-item">
+          <span class="engagement-icon">🔥</span>
+          <span class="engagement-value" data-count="892">0</span>
+          <span class="engagement-label">shares</span>
+        </div>
+      </div>
+
+      <div class="header-stats anim-fade-up" style="--delay: 0.8s">
+        <div class="stat-item">
+          <span class="stat-value">4</span>
+          <span class="stat-label">厳選ツール</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-value">FREE</span>
+          <span class="stat-label">無料で始められる</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-value">2026</span>
+          <span class="stat-label">最新版</span>
+        </div>
+      </div>
+
+      <a href="#ranking" class="cta-button anim-fade-up" style="--delay: 0.9s">
+        <span class="cta-shine"></span>
+        ランキングを見る
+      </a>
+
+      <div class="scroll-hint anim-bounce" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section intro-section reveal" id="intro">
+      <div class="section-header">
+        <span class="section-tag">BEGINNER</span>
+        <h2 class="section-title">はじめての方へ</h2>
+      </div>
+      <div class="intro-card glass-card shine-card">
+        <div class="intro-icon anim-float">💡</div>
+        <div class="intro-body">
+          <p>
+            <strong>AIツール</strong>とは、文章を書いたり、質問に答えたり、資料をまとめたりしてくれる
+            インターネット上のサービスです。スマホやパソコンのブラウザから無料（または一部無料）で使えます。
+          </p>
+          <p>
+            このサイトでは、大学生に特に役立つ4つのAIを<strong>おすすめ順</strong>にランキング形式で紹介しています。
+            用途に合わせて選んでみてください。
+          </p>
+          <ul class="intro-tips">
+            <li>個人情報（学生番号・住所など）は入力しない</li>
+            <li>AIの回答は必ず自分で確認する（間違いがあることもある）</li>
+            <li>レポートは丸写しせず、自分の言葉で書き直す</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ranking-section" id="ranking">
+      <div class="section-header reveal">
+        <span class="section-tag">RANKING</span>
+        <h2 class="section-title glitch-text" data-text="TOP 4">TOP 4</h2>
+        <p class="section-subtitle">大学生の学習・研究・就活シーンをもとに選定</p>
+      </div>
+
+      <div class="tool-bar glass-card reveal" id="search-bar">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="ツール名・用途で検索（例：レポート、英語、就活）"
+            autocomplete="off"
+            aria-label="AIツールを検索"
+          >
+          <button type="button" class="search-clear" id="search-clear" aria-label="検索をクリア" hidden>✕</button>
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="filter-pill filter-pill--active" data-filter="all">すべて</button>
+          <button type="button" class="filter-pill" data-filter="favorites" id="favorites-filter">
+            ♥ お気に入り <span class="pill-count" id="pill-fav-count">0</span>
+          </button>
+        </div>
+        <p class="search-result-text" id="search-result-text" aria-live="polite"></p>
+      </div>
+
+      <div class="ranking-list" id="ranking-list"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-icon">🔍</span>
+        <p class="empty-title">該当するツールが見つかりません</p>
+        <p class="empty-desc">別のキーワードで検索するか、フィルターを「すべて」に戻してください。</p>
+      </div>
+    </section>
+
+    <section class="section favorites-section reveal" id="favorites">
+      <div class="section-header">
+        <span class="section-tag">FAVORITES</span>
+        <h2 class="section-title">お気に入り一覧</h2>
+        <p class="section-subtitle">♥ を押すと保存されます（ブラウザに記憶）</p>
+      </div>
+      <div class="favorites-list" id="favorites-list"></div>
+      <div class="empty-state empty-state--fav" id="favorites-empty">
+        <span class="empty-icon">♡</span>
+        <p class="empty-title">お気に入りはまだありません</p>
+        <p class="empty-desc">ランキングの ♥ ボタンを押すと、ここに表示されます。</p>
+      </div>
+    </section>
+
+    <section class="section compare-section reveal" id="compare">
+      <div class="section-header">
+        <span class="section-tag">COMPARE</span>
+        <h2 class="section-title">かんたん比較</h2>
+      </div>
+      <div class="table-wrapper glass-card shine-card">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>ツール名</th>
+              <th>得意なこと</th>
+              <th>無料で使える？</th>
+              <th>おすすめシーン</th>
+            </tr>
+          </thead>
+          <tbody id="compare-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section guide-section reveal" id="guide">
+      <div class="section-header">
+        <span class="section-tag">GUIDE</span>
+        <h2 class="section-title">使い方ガイド</h2>
+        <p class="section-subtitle">3ステップで始めよう</p>
+      </div>
+      <div class="guide-steps">
+        <div class="guide-step glass-card shine-card">
+          <span class="step-number">01</span>
+          <h3>目的を決める</h3>
+          <p>「レポートの構成を考えたい」「参考文献を探したい」など、やりたいことをはっきりさせます。</p>
+        </div>
+        <div class="guide-connector" aria-hidden="true"></div>
+        <div class="guide-step glass-card shine-card">
+          <span class="step-number">02</span>
+          <h3>ツールを選ぶ</h3>
+          <p>上のランキングや比較表を参考に、目的に合ったAIを1つ選びます。最初はChatGPTから始めるのがおすすめです。</p>
+        </div>
+        <div class="guide-connector" aria-hidden="true"></div>
+        <div class="guide-step glass-card shine-card">
+          <span class="step-number">03</span>
+          <h3>質問してみる</h3>
+          <p>「〇〇について300字で説明して」のように、具体的に質問すると良い回答が返ってきます。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SNSシェアセクション -->
+    <section class="section share-section reveal" id="share">
+      <div class="share-card">
+        <div class="share-glow" aria-hidden="true"></div>
+        <span class="share-emoji anim-float">📲</span>
+        <h2 class="share-title">友達にもシェアしよう</h2>
+        <p class="share-desc">「このランキング知ってた？」って送るだけで話題になる</p>
+        <div class="hashtag-cloud">
+          <span class="hashtag">#大学生</span>
+          <span class="hashtag">#AI活用</span>
+          <span class="hashtag">#勉強垢</span>
+          <span class="hashtag">#ChatGPT</span>
+          <span class="hashtag">#就活</span>
+          <span class="hashtag">#レポート</span>
+        </div>
+        <button class="share-btn" id="copy-link-btn">
+          <span class="share-btn-icon">🔗</span>
+          リンクをコピー
+        </button>
+        <p class="copy-toast" id="copy-toast">コピーしました！</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-logo">AI<span>RANK</span> 2026</p>
+      <p class="footer-note">※ ランキングは学習用途を想定した参考情報です。各サービスの利用規約を確認のうえご利用ください。</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
